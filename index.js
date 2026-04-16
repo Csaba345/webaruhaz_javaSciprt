@@ -1,0 +1,1 @@
+import  KartyaPublikus  from "./KartyaPublikus.js";
